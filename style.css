@@ -1,0 +1,23 @@
+body{
+    background-color: blueviolet;
+}
+
+h1#profile {
+    color: cadetblue;
+}
+
+main {
+    background-color: aliceblue;
+}
+
+.prg1 {
+    color: black;
+}
+
+.prg2 {
+    color: brown;
+}
+
+.prg3 {
+    color: grey;
+}
